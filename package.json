@@ -1,0 +1,22 @@
+{
+  "name": "lab5_ex1",
+  "version": "1.0.0",
+  "description": "Lab5 Exercise 1 - Complete Node.js REST API with Express, MySQL, and Sequelize",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["express", "mysql", "sequelize", "api", "rest", "nodejs"],
+  "author": "Lab5 Student",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.13.2",
+    "express": "^5.2.1",
+    "multer": "^2.0.2",
+    "mysql2": "^3.16.0",
+    "nodemailer": "^7.0.11",
+    "sequelize": "^6.37.7"
+  }
+}
